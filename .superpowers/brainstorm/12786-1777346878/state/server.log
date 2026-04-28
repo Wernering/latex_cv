@@ -1,0 +1,9 @@
+{"type":"server-started","port":57575,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:57575","screen_dir":"/home/greenghost/Repositories/latex_cv/.superpowers/brainstorm/12786-1777346878/content","state_dir":"/home/greenghost/Repositories/latex_cv/.superpowers/brainstorm/12786-1777346878/state"}
+{"type":"screen-added","file":"/home/greenghost/Repositories/latex_cv/.superpowers/brainstorm/12786-1777346878/content/cv-purpose.html"}
+{"source":"user-event","type":"click","text":"A\n    \n      Tech / Software Engineering\n      Skills, projects, work experience front-and-center. Used for dev/engineering roles.","choice":"a","id":null,"timestamp":1777347769862}
+{"source":"user-event","type":"click","text":"C\n    \n      General Professional\n      Versatile structure — works across industries. Flexible sections.","choice":"c","id":null,"timestamp":1777347785246}
+{"source":"user-event","type":"click","text":"A\n    \n      Tech / Software Engineering\n      Skills, projects, work experience front-and-center. Used for dev/engineering roles.","choice":"a","id":null,"timestamp":1777347785758}
+{"type":"screen-added","file":"/home/greenghost/Repositories/latex_cv/.superpowers/brainstorm/12786-1777346878/content/cv-layout.html"}
+{"type":"screen-added","file":"/home/greenghost/Repositories/latex_cv/.superpowers/brainstorm/12786-1777346878/content/cv-style.html"}
+{"type":"screen-added","file":"/home/greenghost/Repositories/latex_cv/.superpowers/brainstorm/12786-1777346878/content/cv-accent.html"}
+{"type":"screen-added","file":"/home/greenghost/Repositories/latex_cv/.superpowers/brainstorm/12786-1777346878/content/waiting-1.html"}
