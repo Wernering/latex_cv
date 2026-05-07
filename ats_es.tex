@@ -1,0 +1,87 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[top=1.2cm,bottom=1cm,left=1.8cm,right=1.8cm]{geometry}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{hyperref}
+
+\pagestyle{empty}
+\setlist[itemize]{noitemsep,topsep=1pt,leftmargin=1.2em}
+\setlength{\parskip}{2pt}
+
+\newcommand{\cvsection}[1]{%
+  \vspace{5pt}%
+  {\large\bfseries #1}\\[-6pt]
+  \rule{\linewidth}{0.4pt}\par
+  \vspace{1pt}%
+}
+
+\newcommand{\atsentry}[4]{%
+  \noindent{\bfseries #1} \hfill #3\\
+  #2\par
+  \vspace{1pt}
+  \begin{itemize}#4\end{itemize}
+  \vspace{3pt}
+}
+
+\begin{document}
+
+{\LARGE\bfseries Christofer Mark Werner Hausdorf}\\[2pt]
+{\large Lider Tecnico · Ingeniero Backend}\\[4pt]
+werner.christofer@gmail.com \quad
++56 9 7776 1366 \quad
+Santiago, Chile\\
+linkedin.com/in/cmwh \quad
+github.com/wernering
+
+\cvsection{Perfil}
+Ingeniero Backend con 7 anos desarrollando microservicios en Python y TypeScript en produccion. Diseno sistemas orientados a eventos, servicios de optimizacion matematica y arquitecturas IoT distribuidas --- reduciendo tiempos de operacion de horas a minutos. Lidero equipos tecnicos, introdujo cultura de testing desde cero y establecio estandares de calidad de codigo.
+
+\cvsection{Habilidades}
+\textbf{Lenguajes:} Python, TypeScript \quad
+\textbf{Backend:} FastAPI, NestJS \quad
+\textbf{Frontend:} Next.js\\
+\textbf{BD Relacional:} MySQL, PostgreSQL \quad
+\textbf{NoSQL:} InfluxDB, Redis, Memgraph, Neo4j\\
+\textbf{ORM:} SQLAlchemy, Prisma \quad
+\textbf{Testing:} Playwright, Gherkin \quad
+\textbf{Otros:} MQTT, OR-Tools, CPLEX
+
+\cvsection{Experiencia}
+
+\atsentry{Tech Leader}{Andespath, Santiago, Chile (Startup -- Software a medida para sistemas roboticos)}{Sep 2025 -- Abr 2026}{
+  \item Disene e implemente una arquitectura orientada a eventos con el patron Outbox para una plataforma de arriendo privado, garantizando entrega confiable de mensajes y consistencia de datos entre servicios distribuidos.
+  \item Desarrolle una suite end-to-end con Gherkin + Playwright cubriendo todos los flujos principales, estableciendo la primera linea base de regresion automatizada del proyecto.
+  \item Introduje pruebas unitarias desde cero y revise mas de 50 PRs para un equipo de 2 desarrolladores junior, elevando los estandares de calidad y apoyando su crecimiento hacia nivel medio.
+  \item Introduje desarrollo asistido por IA estructurado mediante lineamientos en CLAUDE.md, asegurando supervision consistente de la calidad del codigo generado por IA en todo el equipo.
+}
+
+\atsentry{Lider de Proyecto}{Tecnoandina SPA, Santiago, Chile (Startup -- Fabricante de dispositivos IoT e integrador SCADA)}{Oct 2022 -- Sep 2025}{
+  \item Redisene un sistema de microservicios con problemas de rendimiento en un monorepo orientado a colas, eliminando cuellos de botella de RAM y agotamiento de conexiones, reduciendo el tiempo de calculo de KPIs en un 50\%.
+  \item Desarrolle y desplegue un microservicio de optimizacion matematica con Python, FastAPI, Google OR-Tools y MySQL, reduciendo tiempos de operaciones criticas de horas a minutos.
+  \item Desarrolle un prototipo de grafo de conocimiento en Memgraph y Neo4j, disenando el modelo de relaciones entre entidades y la ontologia subyacente desde cero.
+  \item Analice y recomende herramientas y buenas practicas de desarrollo, creando un marco estandarizado que redujo los comentarios en revisiones de codigo en un 30\%.
+}
+
+\atsentry{Ingeniero de Proyecto}{Tecnoandina SPA, Santiago, Chile}{Ago 2019 -- Oct 2022}{
+  \item Construi un microservicio de ingesta MQTT que normaliza datos de mas de 1.000 dispositivos IoT de 3 tipos, habilitando consultas InfluxDB optimizadas y una capa API unificada.
+  \item Lidere la migracion de un monolito de calculo de KPIs a una red de microservicios paralelizada, aumentando la confiabilidad del ~70\% al 95\%+ y reduciendo el tiempo de procesamiento de varias horas a una hora.
+}
+
+\cvsection{Educacion}
+
+\noindent{\bfseries Ingenieria Civil Industrial} \hfill Nov 2018\\
+Universidad Tecnica Federico Santa Maria, Valparaiso, Chile
+
+\cvsection{Certificados}
+
+\noindent Especializacion en Deep Learning --- DeepLearning.AI, Coursera \hfill 2023\\
+Machine Learning --- DeepLearning.AI \& Stanford, Coursera \hfill 2023
+
+\cvsection{Idiomas}
+
+Espanol (Nativo) \quad Ingles (C1)
+
+\end{document}

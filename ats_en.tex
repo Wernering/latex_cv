@@ -1,0 +1,87 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[top=1.5cm,bottom=1.5cm,left=2cm,right=2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{hyperref}
+
+\pagestyle{empty}
+\setlist[itemize]{noitemsep,topsep=2pt,leftmargin=1.2em}
+\setlength{\parskip}{3pt}
+
+\newcommand{\cvsection}[1]{%
+  \vspace{8pt}%
+  {\large\bfseries #1}\\[-6pt]
+  \rule{\linewidth}{0.4pt}\par
+  \vspace{2pt}%
+}
+
+\newcommand{\atsentry}[4]{%
+  \noindent{\bfseries #1} \hfill #3\\
+  #2\par
+  \vspace{2pt}
+  \begin{itemize}#4\end{itemize}
+  \vspace{4pt}
+}
+
+\begin{document}
+
+{\LARGE\bfseries Christofer Mark Werner Hausdorf}\\[2pt]
+{\large Technical Lead · Backend Engineer}\\[4pt]
+werner.christofer@gmail.com \quad
++56 9 7776 1366 \quad
+Santiago, Chile\\
+linkedin.com/in/cmwh \quad
+github.com/wernering
+
+\cvsection{Profile}
+Backend engineer with 7 years building Python and TypeScript microservices in production. Designed event-driven systems, mathematical optimization services, and distributed IoT architectures --- cutting critical operation times from hours to minutes. Led engineering teams, introduced testing culture from zero, and established code quality standards.
+
+\cvsection{Skills}
+\textbf{Languages:} Python, TypeScript \quad
+\textbf{Backend:} FastAPI, NestJS \quad
+\textbf{Frontend:} Next.js\\
+\textbf{Relational DB:} MySQL, PostgreSQL \quad
+\textbf{NoSQL:} InfluxDB, Redis, Memgraph, Neo4j\\
+\textbf{ORM:} SQLAlchemy, Prisma \quad
+\textbf{Testing:} Playwright, Gherkin \quad
+\textbf{Other:} MQTT, OR-Tools, CPLEX
+
+\cvsection{Experience}
+
+\atsentry{Tech Leader}{Andespath, Santiago, Chile (Startup -- Custom software for robotics-adjacent systems)}{Sep 2025 -- Apr 2026}{
+  \item Designed and implemented an event-driven architecture with the Outbox pattern for a private rental platform, ensuring reliable message delivery and data consistency across distributed services.
+  \item Authored a Gherkin + Playwright end-to-end suite covering all core user flows, establishing the project's first automated regression baseline.
+  \item Introduced unit testing from zero and reviewed 50+ PRs for a 2-person junior team, raising the code quality bar and supporting developer growth toward mid-level.
+  \item Introduced structured AI-assisted development via CLAUDE.md guidelines, ensuring consistent quality oversight of AI-generated code team-wide.
+}
+
+\atsentry{Project Leader}{Tecnoandina SPA, Santiago, Chile (Startup -- IoT device manufacturer and SCADA system integrator)}{Oct 2022 -- Sep 2025}{
+  \item Redesigned an underperforming microservice system into a queue-driven monorepo, eliminating RAM bottlenecks and database connection exhaustion while cutting client KPI calculation times by 50\%.
+  \item Developed and deployed a mathematical optimization microservice using Python, FastAPI, Google OR-Tools, and MySQL, reducing time on critical client operations from hours to minutes.
+  \item Prototyped a client knowledge graph in Memgraph and Neo4j, designing the entity relationship model and underlying ontology from scratch.
+  \item Analyzed and recommended development tools and best practices, creating a standardized framework that reduced code review comments by 30\%, improving maintainability and team productivity.
+}
+
+\atsentry{Project Engineer}{Tecnoandina SPA, Santiago, Chile}{Aug 2019 -- Oct 2022}{
+  \item Built an MQTT ingestion microservice normalizing data from 1,000+ IoT devices across 3 device types, enabling optimized InfluxDB queries and a unified API layer downstream.
+  \item Drove migration from a KPI calculation monolith to a parallelized microservice network, increasing reliability from ~70\% to 95\%+ and cutting processing time from several hours to one hour.
+}
+
+\cvsection{Education}
+
+\noindent{\bfseries Industrial Engineer} \hfill Nov 2018\\
+Universidad Tecnica Federico Santa Maria, Valparaiso, Chile
+
+\cvsection{Certificates}
+
+\noindent Deep Learning Specialization --- DeepLearning.AI, Coursera \hfill 2023\\
+Machine Learning --- DeepLearning.AI \& Stanford, Coursera \hfill 2023
+
+\cvsection{Languages}
+
+Spanish (Native) \quad English (C1)
+
+\end{document}

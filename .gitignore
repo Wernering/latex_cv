@@ -1,5 +1,7 @@
 # LaTeX build artifacts
 output/
+.build/
+pdf/
 *.aux
 *.log
 *.out

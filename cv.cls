@@ -3,7 +3,7 @@
 \LoadClass[10pt,a4paper]{article}
 
 % --- Packages ---
-\RequirePackage[top=1.5cm,bottom=1.5cm,left=1.2cm,right=1.2cm]{geometry}
+\RequirePackage[top=1.4cm,bottom=1.2cm,left=1.2cm,right=1.2cm]{geometry}
 \RequirePackage{paracol}
 \RequirePackage[dvipsnames]{xcolor}
 \RequirePackage{fontspec}
@@ -20,7 +20,7 @@
 % --- Typography ---
 \setmainfont{Latin Modern Roman}
 \pagestyle{empty}
-\setlist[itemize]{noitemsep,topsep=2pt,leftmargin=1em}
+\setlist[itemize]{noitemsep,topsep=1pt,leftmargin=1em}
 
 % --- Layout ---
 % Single wrapper avoids nested \begin{paracol} env-stack conflict.
@@ -30,25 +30,25 @@
   \columnratio{0.38}%
   \begin{paracol}{2}%
   \backgroundcolor{c[0]}{gray!10}%
-  \setlength{\parskip}{3pt}%
+  \setlength{\parskip}{2pt}%
 }{%
   \end{paracol}%
 }
 
 \newcommand{\cvsection}[1]{%
-  \vspace{8pt}%
+  \vspace{5pt}%
   {\color{accentcolor}\bfseries\small\MakeUppercase{#1}}\par
   \vspace{1pt}%
   {\color{accentcolor}\rule{\linewidth}{0.5pt}}\par
-  \vspace{4pt}%
+  \vspace{2pt}%
 }
 
 % --- Main Column Commands ---
 \newcommand{\cventry}[4]{%
   \noindent{\bfseries #1}\hfill{\small\color{midgray}#3}\\%
-  {\color{accentcolor}#2}\\[2pt]%
+  {\color{accentcolor}#2}\\[1pt]%
   \begin{itemize}#4\end{itemize}%
-  \vspace{6pt}%
+  \vspace{3pt}%
 }
 
 \newcommand{\cvproject}[3]{%
@@ -57,7 +57,8 @@
 }
 
 \newcommand{\cvcert}[2]{%
-  \noindent #1\hfill{\small\color{midgray}#2}\par\vspace{2pt}%
+  \noindent #1\par
+  {\small\color{midgray}#2}\par\vspace{4pt}%
 }
 
 % --- Sidebar Commands ---

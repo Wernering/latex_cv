@@ -1,0 +1,71 @@
+\documentclass{cv}
+
+\name{Christofer Mark Werner Hausdorf}
+\tagline{Technical Lead · Backend Engineer}
+
+\begin{document}
+\makeheader
+
+\begin{cvbody}
+
+% ==============================
+% SIDEBAR
+% ==============================
+
+\cvcontact{werner.christofer@gmail.com}{+56 9 7776 1366}{Santiago, Chile}
+\cvlink{linkedin.com/in/cmwh}{https://www.linkedin.com/in/cmwh/}
+\cvlink{github.com/wernering}{https://github.com/wernering}
+
+\cvsection{Skills}
+\textbf{Languages:} Python, TypeScript\\[3pt]
+\textbf{Backend:} FastAPI, NestJS\\[3pt]
+\textbf{Frontend:} Next.js\\[3pt]
+\textbf{Relational DB:} MySQL, PostgreSQL\\[3pt]
+\textbf{NoSQL:} InfluxDB, Redis, Memgraph, Neo4j\\[3pt]
+\textbf{ORM:} SQLAlchemy, Prisma\\[3pt]
+\textbf{Testing:} Playwright, Gherkin\\[3pt]
+\textbf{Other:} MQTT, OR-Tools, CPLEX
+
+\cvsection{Languages}
+\cvsublang{Spanish}{Native}
+\cvsublang{English}{C1}
+
+\cvsection{Education}
+{\bfseries Industrial Engineer}\\
+Universidad Técnica Federico Santa María\\
+{\small\color{midgray}Valparaíso, Chile --- Nov 2018}
+
+\cvsection{Certificates}
+\cvcert{\href{https://coursera.org/share/927bbc10fe7fac526a6bb5a24b1849f9}{Deep Learning Specialization}}{DeepLearning.AI, Coursera · 2023}
+\cvcert{\href{https://coursera.org/share/ee7eead26ac1cec1bd4c51e724aeb390}{Machine Learning}}{DeepLearning.AI \& Stanford, Coursera · 2023}
+
+% ==============================
+\switchcolumn
+% ==============================
+
+\cvsection{Profile}
+Backend engineer with 7 years building Python and TypeScript microservices in production. Designed event-driven systems, mathematical optimization services, and distributed IoT architectures --- cutting critical operation times from hours to minutes. Led engineering teams, introduced testing culture from zero, and established code quality standards.
+
+\cvsection{Experience}
+
+\cventry{Tech Leader}{Andespath, Santiago, Chile\\{\color{midgray}\small\itshape Startup · Custom software for robotics-adjacent systems}}{Sep 2025 -- Apr 2026}{
+  \item Designed and implemented an event-driven architecture with the Outbox pattern for a private rental platform, ensuring reliable message delivery and data consistency across distributed services.
+  \item Authored a Gherkin + Playwright end-to-end suite covering all core user flows --- establishing the project's first automated regression baseline.
+  \item Introduced unit testing from zero and reviewed 50+ PRs for a 2-person junior team, raising the code quality bar and supporting developer growth toward mid-level.
+  \item Introduced structured AI-assisted development via CLAUDE.md guidelines, ensuring consistent quality oversight of AI-generated code team-wide.
+}
+
+\cventry{Project Leader}{Tecnoandina SPA, Santiago, Chile\\{\color{midgray}\small\itshape Startup · IoT device manufacturer \& SCADA system integrator}}{Oct 2022 -- Sep 2025}{
+  \item Redesigned an underperforming microservice system into a queue-driven monorepo, eliminating RAM bottlenecks and database connection exhaustion while cutting client KPI calculation times by 50\%.
+  \item Developed and deployed a mathematical optimization microservice utilizing Python, FastAPI, Google OR-Tools, and MySQL, streamlining complex decision-making processes and reducing time on critical client operations from hours to minutes.
+  \item Prototyped a client knowledge graph in Memgraph and Neo4j, designing the entity relationship model and underlying ontology from scratch.
+  \item Analyzed and recommended development tools and best practices, creating a standardized framework that reduced code review comments by 30\%, improving maintainability and team productivity.
+}
+
+\cventry{Project Engineer}{Tecnoandina SPA, Santiago, Chile}{Aug 2019 -- Oct 2022}{
+  \item Built an MQTT ingestion microservice normalizing data from 1,000+ IoT devices across 3 device types, enabling optimized InfluxDB queries and a unified API layer downstream.
+  \item Drove migration from a KPI calculation monolith to a parallelized microservice network, increasing reliability from $\sim$70\% to 95\%+ and cutting processing time from several hours to one hour.
+}
+
+\end{cvbody}
+\end{document}

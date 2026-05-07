@@ -1,0 +1,71 @@
+\documentclass{cv}
+
+\name{Christofer Mark Werner Hausdorf}
+\tagline{Líder Técnico · Ingeniero Backend}
+
+\begin{document}
+\makeheader
+
+\begin{cvbody}
+
+% ==============================
+% SIDEBAR
+% ==============================
+
+\cvcontact{werner.christofer@gmail.com}{+56 9 7776 1366}{Santiago, Chile}
+\cvlink{linkedin.com/in/cmwh}{https://www.linkedin.com/in/cmwh/}
+\cvlink{github.com/wernering}{https://github.com/wernering}
+
+\cvsection{Habilidades}
+\textbf{Lenguajes:} Python, TypeScript\\[3pt]
+\textbf{Backend:} FastAPI, NestJS\\[3pt]
+\textbf{Frontend:} Next.js\\[3pt]
+\textbf{BD Relacional:} MySQL, PostgreSQL\\[3pt]
+\textbf{NoSQL:} InfluxDB, Redis, Memgraph, Neo4j\\[3pt]
+\textbf{ORM:} SQLAlchemy, Prisma\\[3pt]
+\textbf{Testing:} Playwright, Gherkin\\[3pt]
+\textbf{Otros:} MQTT, OR-Tools, CPLEX
+
+\cvsection{Idiomas}
+\cvsublang{Español}{Nativo}
+\cvsublang{Inglés}{C1}
+
+\cvsection{Educación}
+{\bfseries Ingeniería Civil Industrial}\\
+Universidad Técnica Federico Santa María\\
+{\small\color{midgray}Valparaíso, Chile --- Nov 2018}
+
+\cvsection{Certificados}
+\cvcert{\href{https://coursera.org/share/927bbc10fe7fac526a6bb5a24b1849f9}{Especialización en Deep Learning}}{DeepLearning.AI, Coursera · 2023}
+\cvcert{\href{https://coursera.org/share/ee7eead26ac1cec1bd4c51e724aeb390}{Machine Learning}}{DeepLearning.AI \& Stanford, Coursera · 2023}
+
+% ==============================
+\switchcolumn
+% ==============================
+
+\cvsection{Perfil}
+Ingeniero Backend con 7 años desarrollando microservicios en Python y TypeScript en producción. Diseñó sistemas orientados a eventos, servicios de optimización matemática y arquitecturas IoT distribuidas --- reduciendo tiempos de operación de horas a minutos. Lideró equipos técnicos, introdujo cultura de testing desde cero y estableció estándares de calidad de código.
+
+\cvsection{Experiencia}
+
+\cventry{Tech Leader}{Andespath, Santiago, Chile\\{\color{midgray}\small\itshape Startup · Software a medida para sistemas robóticos}}{Sep 2025 -- Abr 2026}{
+  \item Diseñé e implementé una arquitectura orientada a eventos con el patrón Outbox para una plataforma de arriendo privado, garantizando entrega confiable de mensajes y consistencia de datos entre servicios distribuidos.
+  \item Desarrollé una suite end-to-end con Gherkin + Playwright cubriendo todos los flujos principales --- estableciendo la primera línea base de regresión automatizada del proyecto.
+  \item Introduje pruebas unitarias desde cero y revisé más de 50 PRs para un equipo de 2 desarrolladores junior, elevando los estándares de calidad y apoyando su crecimiento hacia nivel medio.
+  \item Introduje desarrollo asistido por IA estructurado mediante lineamientos en CLAUDE.md, asegurando supervisión consistente de la calidad del código generado por IA en todo el equipo.
+}
+
+\cventry{Líder de Proyecto}{Tecnoandina SPA, Santiago, Chile\\{\color{midgray}\small\itshape Startup · Fabricante de dispositivos IoT e integrador SCADA}}{Oct 2022 -- Sep 2025}{
+  \item Rediseñé un sistema de microservicios con problemas de rendimiento en un monorepo orientado a colas, eliminando cuellos de botella de RAM y agotamiento de conexiones, reduciendo el tiempo de cálculo de KPIs en un 50\%.
+  \item Desarrollé y desplegué un microservicio de optimización matemática con Python, FastAPI, Google OR-Tools y MySQL, reduciendo tiempos de operaciones críticas de horas a minutos.
+  \item Desarrollé un prototipo de grafo de conocimiento en Memgraph y Neo4j, diseñando el modelo de relaciones entre entidades y la ontología subyacente desde cero.
+  \item Analicé y recomendé herramientas y buenas prácticas de desarrollo, creando un marco estandarizado que redujo los comentarios en revisiones de código en un 30\%.
+}
+
+\cventry{Ingeniero de Proyecto}{Tecnoandina SPA, Santiago, Chile}{Ago 2019 -- Oct 2022}{
+  \item Construí un microservicio de ingesta MQTT que normaliza datos de más de 1.000 dispositivos IoT de 3 tipos, habilitando consultas InfluxDB optimizadas y una capa API unificada.
+  \item Lideré la migración de un monolito de cálculo de KPIs a una red de microservicios paralelizada, aumentando la confiabilidad del $\sim$70\% al 95\%+ y reduciendo el tiempo de procesamiento de varias horas a una hora.
+}
+
+\end{cvbody}
+\end{document}
